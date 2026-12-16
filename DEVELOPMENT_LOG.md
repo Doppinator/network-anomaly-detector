@@ -77,3 +77,22 @@ A `packet_received()` function was introduced and passed to Scapy's `sniff()` fu
 ```python
 sniff(count=5, prn=packet_received)
 
+## 8 December 2026 — Traffic Window Aggregation
+
+### Objective
+
+Implement a mechanism for aggregating individual packet features into defined observation windows to enable statistical analysis of network traffic.
+
+### Implementation
+
+A `WindowFeatures` dataclass was introduced to store aggregated traffic statistics within one-second, non-overlapping observation windows. These statistics include total packet counts, ARP requests and replies, broadcast packet counts and unique source MAC addresses.
+
+Packet timestamps are used to determine the appropriate observation window. Python sets are used to identify unique source MAC addresses without counting duplicate observations.
+
+### Design Justification
+
+Window aggregation separates packet inspection from detection logic, allowing multiple detection strategies to evaluate the same traffic statistics. Empty observation windows are retained to ensure that periods of inactivity are represented in the dataset.
+
+### Next Step
+
+Implement offline PCAP ingestion and connect the feature extraction and window aggregation modules to form a complete traffic processing pipeline.
