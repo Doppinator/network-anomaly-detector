@@ -1,0 +1,28 @@
+sudo tcpdump -i eth0 -nn -e icmp
+[sudo] password for john: 
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+00:04:39.726806 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 1, length 64
+00:04:39.726898 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 1, length 64
+00:04:40.746725 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 2, length 64
+00:04:40.746810 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 2, length 64
+00:04:41.747563 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 3, length 64
+00:04:41.747636 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 3, length 64
+00:04:42.795236 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 4, length 64
+00:04:42.795324 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 4, length 64
+00:04:43.818413 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 5, length 64
+00:04:43.818486 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 5, length 64
+00:04:44.842299 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 6, length 64
+00:04:44.842383 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 6, length 64
+00:04:45.866343 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 7, length 64
+00:04:45.866436 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 7, length 64
+00:04:46.890368 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 8, length 64
+00:04:46.890446 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 8, length 64
+00:04:47.914430 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 9, length 64
+00:04:47.914509 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 9, length 64
+00:04:48.938180 3c:18:a0:99:12:ea > 34:97:f6:95:0d:a8, ethertype IPv4 (0x0800), length 98: 192.168.0.202 > 192.168.0.201: ICMP echo request, id 33871, seq 10, length 64
+00:04:48.938279 34:97:f6:95:0d:a8 > 3c:18:a0:99:12:ea, ethertype IPv4 (0x0800), length 98: 192.168.0.201 > 192.168.0.202: ICMP echo reply, id 33871, seq 10, length 64
+^C
+20 packets captured
+20 packets received by filter
+0 packets dropped by kernel

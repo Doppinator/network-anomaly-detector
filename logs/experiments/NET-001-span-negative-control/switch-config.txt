@@ -1,0 +1,121 @@
+Building configuration...
+
+Current configuration : 2957 bytes
+!
+version 15.0
+no service pad
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname Dissertation-SW1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no aaa new-model
+system mtu routing 1500
+!
+!
+ip name-server 192.168.0.1
+ip name-server 1.1.1.1
+!
+!
+crypto pki trustpoint TP-self-signed-3173301632
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-3173301632
+ revocation-check none
+ rsakeypair TP-self-signed-3173301632
+!
+!
+crypto pki certificate chain TP-self-signed-3173301632
+ certificate self-signed 01
+  3082022B 30820194 A0030201 02020101 300D0609 2A864886 F70D0101 05050030 
+  31312F30 2D060355 04031326 494F532D 53656C66 2D536967 6E65642D 43657274 
+  69666963 6174652D 33313733 33303136 3332301E 170D3933 30333031 30303030 
+  35355A17 0D323030 31303130 30303030 305A3031 312F302D 06035504 03132649 
+  4F532D53 656C662D 5369676E 65642D43 65727469 66696361 74652D33 31373333 
+  30313633 3230819F 300D0609 2A864886 F70D0101 01050003 818D0030 81890281 
+  8100A34F E0B5B09D 69DED33C 14F15C78 2C31671E CE6060AA 5284523E 837CB11C 
+  D83038F0 8E2FA807 0666D2C7 0A366019 7D70ECBE 9F12FDCC 92F7555D 4F2C8426 
+  EC05E8CB 7242AC22 874D297F EA7D6D56 09C17903 78E56D25 B1C9E049 D0718287 
+  3438E26E B76494BD 30447480 EF94AAA1 7B2D7176 56CC1F7B E31AC7B8 ED2792AD 
+  1BA30203 010001A3 53305130 0F060355 1D130101 FF040530 030101FF 301F0603 
+  551D2304 18301680 1488DA06 6B719003 C24ABFF8 DA88915A A8979479 B7301D06 
+  03551D0E 04160414 88DA066B 719003C2 4ABFF8DA 88915AA8 979479B7 300D0609 
+  2A864886 F70D0101 05050003 81810097 8BA15FEB A3FB33EB 813987B8 1F92BF58 
+  EB1DD3E1 0BDE0CBB 577E0E89 F77433B1 F37A928C 8157AC76 E901C8F1 096FA601 
+  5611199C E793A00B 01EA6D33 56B64F22 304B1892 0402E82C B23D2AD3 4E9538F8 
+  E6CF509C 5A8E93D7 CFE14D1E AC9DCF0D 20FEE60B AA5916E4 B176DC73 523D3564 
+  AF7FCE59 7F208912 6EE55DAE 2020E4
+        quit
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+vlan internal allocation policy ascending
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/1
+!
+interface FastEthernet0/2
+!
+interface FastEthernet0/3
+!
+interface FastEthernet0/4
+!
+interface FastEthernet0/5
+!
+interface FastEthernet0/6
+!
+interface FastEthernet0/7
+!
+interface FastEthernet0/8
+!
+interface FastEthernet0/9
+!
+interface FastEthernet0/10
+!
+interface FastEthernet0/11
+!
+interface FastEthernet0/12
+!
+interface FastEthernet0/13
+!
+interface FastEthernet0/14
+!
+interface FastEthernet0/15
+!
+interface FastEthernet0/16
+!
+interface FastEthernet0/17
+!
+interface FastEthernet0/18
+!
+interface FastEthernet0/19
+!
+interface FastEthernet0/20
+!
+interface FastEthernet0/21
+!
+interface FastEthernet0/22
+
+
+
+
+
+
+
+
+
+
+
