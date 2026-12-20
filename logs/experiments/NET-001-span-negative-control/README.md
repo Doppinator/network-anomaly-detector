@@ -93,7 +93,6 @@ Following completion of the ping sequence, terminate tcpdump using Ctrl+C and re
 | `ping.txt` | ICMP traffic generation and packet loss statistics |
 | `tcpdump.txt` | Sensor packet capture output and statistics |
 | `switch-config.txt` | Cisco running configuration and SPAN session status |
-| `sensor-config.txt` | Raspberry Pi interface and routing configuration |
 
 ## Interpretation
 
@@ -106,11 +105,6 @@ This experiment establishes a baseline against which the subsequent SPAN configu
 This experiment evaluates known unicast ICMP traffic visibility only. It does not establish the absence of broadcast, multicast or unknown unicast traffic at the sensor interface.
 
 The experiment validates the experimental data collection infrastructure rather than the accuracy or performance of the intrusion detection strategies.
-
-## Dissertation Relevance
-
-- Section 3.1.2 — Network Topology
-- Section 3.1.7 — Experimental Controls
 
 ## Subsequent Experiment
 
