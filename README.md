@@ -1,85 +1,79 @@
-# Wi-Fi Packet Viewer
+# Lightweight Layer-2 Intrusion Detection System
 
-A Python-based network packet inspection tool built using [Scapy](https://scapy.net/). The project explores how network traffic can be captured, inspected and organised to discover conversational network activity.
+## Dissertation Project
+
+**Comparative Evaluation of Lightweight Detection Strategies for Layer-2 Denial-of-Service Attacks in Controlled Environments**
+
+- **Author:** John Dopping
+- **Programme:** BSc (Hons) Network Engineering
+- **Institution:** Blackpool and The Fylde College
+- **Project status:** Active development and experimental validation
 
 ## Overview
 
-Wi-Fi Packet Viewer captures live network packets and examines their contents to provide a readable overview of network activity. Rather than displaying packets only as raw data, it identifies selected protocols and extracts relevant information to make traffic easier to understand.
+This repository contains the development artefact, technical documentation and experimental evidence associated with a research project investigating lightweight intrusion detection strategies for Layer-2 denial-of-service (DoS) attacks, with a particular focus on the Address Resolution Protocol (ARP).
 
-The project was developed as a practical exploration of network packet analysis, protocol handling and Python programming.
+The project aims to evaluate the effectiveness and computational efficiency of different detection strategies in a controlled physical network environment, using affordable and accessible hardware.
 
-## Features
+The system is being developed in Python using Scapy, with a Raspberry Pi acting as a dedicated passive network monitoring sensor.
 
-- **Live packet capture:** Capture packets from the network using Scapy.
-- **ARP inspection:** Display Address Resolution Protocol requests and replies, including relevant IP and MAC address information.
-- **DNS inspection:** Identify and examine DNS traffic.
-- **TCP and UDP inspection:** Recognise TCP and UDP packets and extract useful information about the traffic.
-- **Conversation tracking:** Group communications between endpoints and maintain packet counts for tracked conversations.
-- **TCP connection-state tracking:** Follow basic TCP connection activity.
-- **Service identification:** Use TCP port numbers to identify common network services.
-- **Readable output:** Present selected packet information in a human-readable format, with timestamps and capture statistics.
+## Research Objectives
 
-## How it works
+- Investigate detection strategies applicable to Layer-2 denial-of-service attacks.
+- Develop a modular, lightweight intrusion detection system.
+- Establish a reproducible physical network testbed.
+- Compare detection strategies under normal and anomalous traffic conditions.
+- Evaluate detection accuracy, response time and computational resource consumption.
+- Assess the practical suitability of lightweight intrusion detection in resource-constrained environments.
 
-The application captures packets using Scapy and passes them to protocol-specific handlers for inspection. Each handler extracts information relevant to the protocol being examined, while shared utility functions help organise the output and track conversations.
+## Detection Strategies
 
-The project is organised into separate Python modules, keeping packet capture, protocol handling, conversation tracking, service identification and output formatting distinct. This makes the code easier to understand, maintain and extend.
+Three detection strategies are proposed for comparative evaluation.
 
-## Requirements
-- Python 3.13 or later.
-- Scapy 
+| Strategy | Description | Status |
+|---|---|---|
+| Fixed packet-rate thresholds | Detect abnormal traffic rates using predefined thresholds. | Planned |
+| Adaptive traffic baselines | Identify deviations from observed normal network behaviour. | Planned |
+| Protocol-aware heuristics | Identify anomalous behaviour using Ethernet and ARP protocol characteristics. | Planned |
 
-## Running the application
+The strategies will operate on a shared traffic processing pipeline to support consistent and repeatable comparisons.
 
-Clone the repository and enter the project directory:
+## System Architecture
 
-```bash
-git clone https://github.com/Doppinator/wifi-packet-viewer.git
-cd wifi-packet-viewer
+```text
+Network Traffic
+       |
+       v
+Packet Capture / PCAP Ingestion
+       |
+       v
+Packet Feature Extraction
+       |
+       v
+Traffic Window Aggregation
+       |
+       v
+Detection Strategies
+       |
+       v
+Alerts and Evaluation Results
 ```
 
-Create and activate a virtual environment. The following commands are for Bash; Fish users should use `source .venv/bin/activate.fish` instead.
+The architecture separates packet acquisition, feature extraction, traffic aggregation and detection logic into independent modules.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
+This separation allows multiple detection strategies to analyse equivalent network traffic characteristics.
 
-Install the project dependencies:
+## Current Functionality
 
-```bash
-python -m pip install -r requirements.txt
-```
-
-Run the application:
-
-```bash
-sudo ./.venv/bin/python packet_viewer.py
-```
-
-Elevated privileges may be required for live packet capture on Linux. Only capture traffic on networks and devices you are authorised to inspect.
-
-## Project structure
-
-| File | Purpose |
-|---|---|
-| `packet_viewer.py` | Main application and packet-capture workflow |
-| `protocols.py` | Protocol-specific packet inspection |
-| `conversation.py` | Conversation tracking and packet counts |
-| `services.py` | Common service identification and TCP state handling |
-| `utils.py` | Output formatting and timestamp utilities |
-
-## Scope and limitations
-
-This project is a lightweight packet inspection tool intended for learning and experimentation. It focuses on selected network protocols and presents information extracted from captured packets. It is not intended to be a complete network monitoring platform or an intrusion detection system.
-
-## Learning objectives
-
-This project has provided practical experience with:
-
-- Network packet capture and protocol analysis.
-- Ethernet, IP, ARP, DNS, TCP and UDP traffic.
-- Python modular programming and separation of concerns.
-- Tracking network conversations and basic connection states.
-- Working with Scapy to inspect live network traffic.
-
+- Offline Ethernet packet ingestion from PCAP files.
+- Ethernet and ARP feature extraction.
+- Source and destination MAC address identification.
+- Broadcast frame identification.
+- ARP operation and IP address extraction.
+- One-second, non-overlapping traffic observation windows.
+- Representation of inactive observation windows.
+- Total packet and ARP packet counts.
+- ARP request and reply counts.
+- Broadcast packet counts.
+- Unique source MAC address counts.
+- Packet-rate calculation.
