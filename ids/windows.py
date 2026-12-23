@@ -3,6 +3,10 @@ from dataclasses import dataclass, field
 
 from ids.features import PacketFeatures
 
+""" The WindowFeatures dataclass aggregates packet statistics for a specific time window. 
+    It tracks the total number of packets, ARP packets, ARP requests and replies, broadcast packets, and unique source MAC addresses observed during that window. 
+    It calculates packets per second and ARP packets per second for the window. """
+
 
 @dataclass
 class WindowFeatures:
@@ -53,6 +57,10 @@ class WindowFeatures:
                 features.arp_operation == 2
             ):  # Check if the ARP operation is a reply (2)
                 self.arp_replies += 1  # Increment the ARP reply count
+
+    """ The aggregate_windows function takes an iterable of PacketFeatures and aggregates them into one-second 
+        windows based on the specified duration and start time. It returns a list of WindowFeatures instances 
+        representing the aggregated statistics for each second of the observation period."""
 
 
 def aggregate_windows(

@@ -4,13 +4,16 @@ from itertools import chain
 from ids.capture import read_pcap
 from ids.windows import aggregate_windows
 
+"""This script is the entry point for the IDS. It reads a PCAP capturefile, collates packet data into time windows, 
+    and prints statistics for each second of the experiment."""
+
 
 def main():
     # Set up command-line argument parsing
     parser = argparse.ArgumentParser(description="Lightweight Layer 2 anomaly detector")
-    # Add a positional argument for the PCAP file path
+    # Add a CLI argument for the PCAP file path
     parser.add_argument("pcap", help="Path to the PCAP file")
-    # Add an optional argument for the experiment duration in seconds
+    # Add an argument for the experiment duration in seconds
     parser.add_argument(
         "--duration", type=int, default=60, help="Experiment duration in seconds"
     )
