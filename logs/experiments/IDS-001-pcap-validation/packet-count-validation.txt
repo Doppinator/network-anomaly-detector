@@ -1,0 +1,9 @@
+Independent tcpdump ARP count:
+148
+
+IDS aggregated packet counts:
+Total packets: 1266
+ARP packets: 148
+ARP requests: 118
+ARP replies: 30
+Broadcast packets: 165

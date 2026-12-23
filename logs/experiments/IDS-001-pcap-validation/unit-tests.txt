@@ -1,0 +1,8 @@
+test_arp_request (test_features.FeatureExtractionTests.test_arp_request) ... ok
+test_non_ethernet_packet (test_features.FeatureExtractionTests.test_non_ethernet_packet) ... ok
+test_packet_aggregation (test_windows.WindowAggregationTests.test_packet_aggregation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
