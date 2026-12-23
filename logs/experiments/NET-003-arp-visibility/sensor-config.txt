@@ -1,0 +1,11 @@
+2026-12-23T14:25:39+00:00
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             
+wlan0            UP             192.168.0.48/24 fe80::ff42:6b64:92e7:31/64 
+default via 192.168.0.1 dev wlan0 proto dhcp src 192.168.0.48 metric 600 
+192.168.0.0/24 dev wlan0 proto kernel scope link src 192.168.0.48 metric 600 
+DEVICE         TYPE      STATE                   CONNECTION   
+wlan0          wifi      connected               VM8703399    
+eth0           ethernet  connected               netplan-eth0 
+lo             loopback  connected (externally)  lo           
+p2p-dev-wlan0  wifi-p2p  disconnected            --           

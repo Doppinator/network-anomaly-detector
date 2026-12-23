@@ -1,0 +1,17 @@
+###
+.201 is the Victim host, .202 is the traffic generator.
+###
+
+ARPING 192.168.0.201 from 192.168.0.202 enp0s13f0u2u2
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.230ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.274ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.386ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.252ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.533ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.280ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.395ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.213ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.219ms
+Unicast reply from 192.168.0.201 [34:97:F6:95:0D:A8]  1.392ms
+Sent 10 probes (1 broadcast(s))
+Received 10 response(s)
